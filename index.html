@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus Optimizer</title>
+<link rel="icon" href="logo.png">
+<style>
+ /* mesmas cores do aplicativo */
+ :root{--fundo:#0b1220;--barra:#111a2e;--cartao:#16213a;--azul:#2563eb;--claro:#3b82f6;--texto:#e5edff;--apagado:#8fa0c2}
+ *{box-sizing:border-box;margin:0}
+ body{background:var(--fundo);color:var(--texto);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6}
+ main,header,footer{max-width:900px;margin:auto;padding:24px}
+ header{display:flex;align-items:center;gap:12px;font-weight:700}
+ header img{width:40px}
+ .topo{text-align:center;padding:40px 0}
+ .topo img{width:128px}
+ h1{font-size:clamp(2rem,6vw,3rem);line-height:1.2;margin:12px 0}
+ p{color:var(--apagado)}
+ .botao{display:inline-block;margin:24px 0 8px;padding:14px 32px;background:var(--azul);color:var(--texto);border-radius:6px;text-decoration:none;font-weight:700}
+ .botao:hover,.botao:focus-visible{background:var(--claro)}
+ ul{list-style:none;padding:0;background:var(--barra);border-radius:8px}
+ li{padding:16px 20px;border-bottom:1px solid var(--cartao)}
+ li:last-child{border:0}
+ li b{display:block}
+ li span{color:var(--apagado)}
+ h2{margin:32px 0 12px}
+ footer{font-size:.9rem;color:var(--apagado)}
+</style>
+</head>
+<body>
+<header><img src="logo.png" alt="">Nexus Optimizer</header>
+<main>
+ <section class="topo">
+  <img src="logo.png" alt="Logo do Nexus Optimizer">
+  <h1>Deixe seu PC mais leve para jogar</h1>
+  <p>Otimização completa em um só lugar</p>
+  <a class="botao" id="baixar" href="NexusOptimizer.zip" download>Baixar para Windows</a>
+  <p id="versao"></p>
+ </section>
+ <h2>O que ele faz</h2>
+ <ul>
+  <li><b>Recomendações Personalizadas</b><span>Sugestões de acordo com o seu PC.</span></li>
+  <li><b>Limpeza</b><span>Arquivos temporários e lixeira. Arquivos apagados não voltam.</span></li>
+  <li><b>Ajustes de jogo, visual e privacidade</b><span>Ligue e desligue com um clique.</span></li>
+  <li><b>Inicialização</b><span>Escolha o que abre junto com o Windows.</span></li>
+ </ul>
+ <h2>Como instalar</h2>
+ <p>Baixe o arquivo, extraia o zip e abra o Nexus Optimizer.exe. O programa ainda não tem assinatura digital, então o Windows pode mostrar um aviso.</p>
+</main>
+<footer>Os resultados variam de um PC para outro.</footer>
+<script>
+ // ===== ATUALIZE AQUI A CADA VERSÃO NOVA =====
+ const VERSAO = "0.1";
+ const DATA = "26/12/2026";
+ // ============================================
+ document.getElementById("versao").textContent = `Versão ${VERSAO}, atualizada em ${DATA}`;
+ // evita que o navegador entregue um zip antigo guardado em cache
+ document.getElementById("baixar").href = "NexusOptimizer.zip?v=" + VERSAO;
+</script>
+</body>
+</html>
